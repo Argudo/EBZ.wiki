@@ -1,1 +1,18 @@
 # Documentación EBZ
+## 1. Plan de proyecto
+### 1.1. Recursos humanos
+- Scrum Master : José Luis Argudo Garrido
+- Product Owner : Manuel Pérez Ruiz
+- Arquitecto software: Pedro José García Romera
+- Analista: Juan Manuel Grondona Nuño
+- Diseñador de interfaz de usuario: José Luis Argudo Garrido, Manuel Pérez Ruiz
+- Programador : Pedro Jose García Romera, José Luis Argudo Garrido, Manuel Pérez Ruiz, Juan Manuel Grondona Nuño
+- Tester : Pedro Jose García Romera, José Luis Argudo Garrido, Manuel Pérez Ruiz, Juan Manuel Grondona Nuño
+- Administrador de sistemas: Juan Manuel Grondona Nuño
+### 1.2. Periodicidad de las reuniones
+Las reuniones se celebrarán semanalmente presencialmente y a través de Discord para problemas puntuales 
+### 1.3. Definición 'DONE'
+Para dar el DONE a una historia deberá estar implementada, pasar pruebas básicas y estar sincronizada con la rama principal
+### 1.4. Herramientas utilizadas
+- Visual Studio Code
+- Discord
