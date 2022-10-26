@@ -16,3 +16,4 @@ Para dar el DONE a una historia deberá estar implementada, pasar pruebas básic
 ### 1.4. Herramientas utilizadas
 - Visual Studio Code
 - Discord
+- Draw.io
