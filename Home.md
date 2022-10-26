@@ -10,7 +10,7 @@
 - Tester : Pedro Jose García Romera, José Luis Argudo Garrido, Manuel Pérez Ruiz, Juan Manuel Grondona Nuño
 - Administrador de sistemas: Juan Manuel Grondona Nuño
 ### 1.2. Periodicidad de las reuniones
-Las reuniones se celebrarán semanalmente, presencialmente y a través de Discord para problemas puntuales 
+Las reuniones se celebrarán cada semana y presencialmente. También se celebrarán reuniones telemáticas vía Discord para problemas puntuales.
 ### 1.3. Definición 'DONE'
 Para dar el DONE a una historia deberá estar implementada, pasar pruebas básicas y estar sincronizada con la rama principal
 ### 1.4. Herramientas utilizadas
