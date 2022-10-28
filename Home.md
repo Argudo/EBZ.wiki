@@ -17,3 +17,7 @@ Para dar el DONE a una historia deberá estar implementada, pasar pruebas básic
 - Visual Studio Code
 - Discord
 - Draw.io
+### 1.5 Modelo de casos de uso
+![Casos de uso](https://github.com/Argudo/EBZ/blob/main/An%C3%A1lisis/Caso_de_uso.png)
+### 1.6 Modelo UML
+![UML](https://github.com/Argudo/EBZ/blob/main/An%C3%A1lisis/UML.png)
