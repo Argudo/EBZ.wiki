@@ -22,6 +22,9 @@ Para dar el DONE a una historia deberá estar implementada, pasar pruebas básic
 ### 1.6 Modelo UML
 ![UML](https://github.com/Argudo/EBZ/blob/main/An%C3%A1lisis/UML.png)
 ### 1.7 Bocetos
+#### 1.7.1 Pág. Inicio
 ![Boceto pág. Inicio](https://github.com/Argudo/EBZ/blob/main/An%C3%A1lisis/Bocetos/Pagina%20Inicio.jpg)
+#### 1.7.2 Pág. Iniciar Sesión
 ![Boceto pág. Iniciar Sesión](https://github.com/Argudo/EBZ/blob/main/An%C3%A1lisis/Bocetos/Pagina%20Iniciar%20Sesion.jpg)
+#### 1.7.3 Pág. Cuenta
 ![Boceto pág. Cuenta](https://github.com/Argudo/EBZ/blob/main/An%C3%A1lisis/Bocetos/Pagina%20Cuenta.png)
