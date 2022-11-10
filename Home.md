@@ -16,9 +16,11 @@ Las reuniones se celebrarán cada semana y presencialmente. También se celebrar
 #### 1.3.1. Definición 'DONE'
 Para dar el DONE a una historia deberá estar implementada, pasar pruebas básicas y estar sincronizada con la rama principal
 ### 1.4. Herramientas utilizadas
-- Visual Studio Code
+- IntelliJ
+- Eclipse
 - Discord
 - Draw.io
+- xampp (phpmyadmin)
 ### 1.5 Modelo de casos de uso
 ![Casos de uso](https://github.com/Argudo/EBZ/blob/main/An%C3%A1lisis/Caso_de_uso.png)
 ### 1.6 Modelo UML
