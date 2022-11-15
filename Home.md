@@ -43,6 +43,8 @@ Los seis primeros números de la tarjeta conforman el bin de la tarjeta esto rep
 ### Plantilla
 Teniendo en cuenta lo anterior, estableceremos las siguiente plantilla para la generación de los números de tarjeta  
   
-**[4161 80CC CCCC CCCX]**
+**[4161 80TR CCCC CCCX]**
+- T: Tipo de tarjeta: Débito[0], Crédito[1], Prepago[2]
+- R: Rango tarjeta: Nulo[0], Gold[0], Platinum[1], Diamond[2], Black[3]
 - C: Derivado del número de cuenta  
 - X: El dígito de control  
