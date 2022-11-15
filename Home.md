@@ -41,7 +41,7 @@ Los seis primeros números de la tarjeta conforman el bin de la tarjeta esto rep
 - 7º-15º dígito, Indica el Número de Cuenta
 - Ult. dígito, Indica el Dígito de Control
 ### Plantilla
-Teniendo en cuenta lo anterior, estableceremos las siguiente plantilla para la generación de los números de tarjeta
+Teniendo en cuenta lo anterior, estableceremos las siguiente plantilla para la generación de los números de tarjeta 
 [4161 80CC CCCC CCCX],
 C: Derivado del número de cuenta
 X: El dígito de control
