@@ -33,3 +33,15 @@ Para dar el DONE a una historia deberá estar implementada, pasar pruebas básic
 ![Boceto pág. Iniciar Sesión](https://github.com/Argudo/EBZ/blob/main/An%C3%A1lisis/Bocetos/Pagina%20Iniciar%20Sesion.jpg)
 #### 1.7.3 Pág. Cuenta
 ![Boceto pág. Cuenta](https://github.com/Argudo/EBZ/blob/main/An%C3%A1lisis/Bocetos/Pagina%20Cuenta.png)
+## Generación de Tarjetas
+### Bin Tarjeta
+Los seis primeros números de la tarjeta conforman el bin de la tarjeta esto representa según el dígito lo siguiente:
+- 1er dígito, Indica el Identificador de la gran industria (MII)
+- 2º-6º dígito, Indica el Número de Identificación del Emisor (IIN)
+- 7º-15º dígito, Indica el Número de Cuenta
+- Ult. dígito, Indica el Dígito de Control
+### Plantilla
+Teniendo en cuenta lo anterior, estableceremos las siguiente plantilla para la generación de los números de tarjeta
+[4161 80CC CCCC CCCX],
+C: Derivado del número de cuenta
+X: El dígito de control
