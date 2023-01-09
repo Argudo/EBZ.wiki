@@ -1,5 +1,4 @@
-# Documentación EBZ
-## 1. Plan de proyecto
+## Documentación EBZ
 ### 1.1. Recursos humanos
 - Scrum Master : José Luis Argudo Garrido
 - Product Owner : Manuel Pérez Ruiz
