@@ -1,1 +1,1 @@
-Welcome to the EBZ wiki!
+Bienvenido a la wiki de EBZ.
